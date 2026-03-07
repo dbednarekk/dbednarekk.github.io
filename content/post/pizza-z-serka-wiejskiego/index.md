@@ -3,7 +3,7 @@ title: pizza serek wiejski
 description: Przyszny i prosty przepis na pizza serek wiejski
 slug: pizza-sererk-wiejski
 date: 2025-10-26
-image: cover.png
+# image: cover.png
 categories: Obiad
 tags:
   - Obiad

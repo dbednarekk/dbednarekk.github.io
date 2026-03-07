@@ -3,7 +3,7 @@ title: pizza z twarogu
 description: Przyszny i prosty przepis na pizza z twarogu
 slug: pizza-twarog
 date: 2025-10-26
-image: cover.png
+# image: cover.png
 categories: Obiad
 tags:
 weight: 1

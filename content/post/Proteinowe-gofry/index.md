@@ -3,7 +3,7 @@ title: Proteinowe gofry
 description: Przyszny i prosty przepis na Proteinowe gofry
 slug: gofry
 date: 2025-12-14
-image: cover.png
+# image: cover.png
 categories:
 tags:
 weight: 1

@@ -3,7 +3,8 @@ title: tortilla lemon chicken
 description: Przyszny i prosty przepis na tortilla lemon chicken
 slug: lemon-chicken
 date: 2025-10-21
-image: cover.png
+# image: cover.png
+
 categories: Obiad
 tags:
 weight: 1
