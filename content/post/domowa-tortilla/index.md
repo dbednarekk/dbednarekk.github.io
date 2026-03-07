@@ -4,9 +4,8 @@ description: Przyszny i prosty przepis na domowa tortilla
 slug: tortilla
 date: 2025-10-19
 image: cover.png
-categories: Obiad
+categories: tortilla
 tags:
-  - Obiad
   - tortilla
   - szybkie
 weight: 1
