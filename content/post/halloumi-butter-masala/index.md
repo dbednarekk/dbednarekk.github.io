@@ -1,6 +1,6 @@
 ---
 title: halloumi butter masala
-description: Przyszny i prosty przepis na 
+description: Rozkoszny halloumi butter masala
 slug: tortilla
 date: 2026-03-07
 categories: Obiad
